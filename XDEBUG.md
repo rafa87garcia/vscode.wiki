@@ -2,7 +2,7 @@
 
 Crear archivo .ddev/php/xdebug_client_port.ini con el contenido
 
-`[PHP]
+[PHP]
 xdebug.mode=debug
 xdebug.start_with_request=trigger
-xdebug.client_port=9003`
+xdebug.client_port=9003
